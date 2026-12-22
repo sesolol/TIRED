@@ -174,6 +174,8 @@ function resetDemo() {
 
     readings.hormones = "Normal";
 
+    let currentScreen="home"
+
 
     openScreen("home");
 
